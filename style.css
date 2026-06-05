@@ -1,0 +1,97 @@
+body{
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    margin-left: 200px;
+    background: #744577;
+}
+#h12 {
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 3rem;
+    font-weight: 500;
+    height: 100;
+    width: 2500px;
+    border-radius: 65%;
+    background-color: #C1EBE9;
+    color:#8A7650;
+}
+.container{
+    overflow: hidden;
+    width: 70%;
+    border-radius: 8px;
+    background: #f4f4f4;
+    padding: 20px 0;
+    box-shadow: 2px 2px 2px rgba(0,0,0,0.15);
+}
+.wrapper{
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 12rem;
+    gap: 2rem;
+    width: max-content;
+    animation: animate 10s linear infinite;
+}
+
+.wrapper img{
+    width: 100%;
+    height: 14rem;
+    object-fit: cover;
+    transition:  trasform 0.2s ease-in-out;
+}
+
+.wrapper :hover{
+    animation-play-state: paused;
+    cursor: pointer
+}
+
+.wrapper img :hover{
+    transform: scale(1.1);
+}
+
+@keyframes animate {
+    to {
+        transform: translateX(calc(-5 * (12rem + 2rem)));
+    }
+}
+
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    padding:20px;
+    background: #744577;
+}
+
+.column{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.wonder{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.wonder img{
+    width:250px;
+    height:170px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.wonder img:hover{
+    transform:scale(1.08);
+}
+
+.wonder span{
+    font-size:28px;
+    font-weight:bold;
+    font-family:"Times New Roman", serif;
+}
